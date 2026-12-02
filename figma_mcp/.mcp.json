@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "figma-mcp-go": {
+      "type": "stdio",
+      "command": "/home/dr_mokira/.local/bin/figma-mcp-go",
+      "args": [],
+      "env": {}
+    }
+  }
+}
